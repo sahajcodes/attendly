@@ -33,7 +33,23 @@ Developed as a collaborative project, Attendly provides dedicated teacher and st
 - Login attempt protection.
 - Password reset functionality.
 - CSRF protection and security headers.
+## Application Screenshots
 
+### Homepage
+![Attendly Homepage LightMode](static/screenshots/homepage-lightmode.png)
+![Attendly Homepage DarkMode](static/screenshots/homepage-darkmode.png)
+
+### Teacher Dashboard
+![Teacher Dashboard](static/screenshots/teacher-dashboard.png)
+
+### QR Attendance Sessions
+![QR Attendance](static/screenshots/qr-session.png)
+
+### Student Dashboard
+![Student Dashboard](static/screenshots/student-dashboard.png)
+
+### Attendance Reports
+![Attendance](static/screenshots/attendance.png)
 ## Technology Stack
 
 | Category | Technology |
