@@ -1,10 +1,3 @@
-"""Database connection and schema for Attendly (Supabase / PostgreSQL).
-
-create_tables() can run any number of times. It only adds what is missing,
-so existing data is never deleted.
-
-    python database.py      creates or updates the tables
-"""
 import logging
 import re
 import atexit
@@ -21,9 +14,6 @@ log = logging.getLogger("attendly.db")
 # Lets the rest of the app catch duplicate-key errors without knowing the driver.
 IntegrityError = psycopg.IntegrityError
 
-# Every table the app uses. Row Level Security is turned on for each one, so
-# Supabase's public API (the anon key) cannot read or change them. The app
-# connects as the table owner, which RLS does not block.
 APP_TABLES = [
     "users",
     "students",
@@ -393,8 +383,7 @@ def create_tables():
         conn.execute("CREATE INDEX IF NOT EXISTS idx_sessions_teacher ON attendance_sessions(teacher_id, class_id)")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_enroll_student ON student_enrollments(student_id)")
         conn.execute("CREATE INDEX IF NOT EXISTS idx_resets_user ON password_resets(user_id)")
-
-        # Block the public Supabase API from reading or writing app tables.
+        
         for table in APP_TABLES:
             conn.execute(f"ALTER TABLE {table} ENABLE ROW LEVEL SECURITY")
 

@@ -1,7 +1,3 @@
-"""Check that Attendly can reach its Supabase database.
-
-Run:  python check_db.py
-"""
 import sys
 from urllib.parse import urlsplit
 

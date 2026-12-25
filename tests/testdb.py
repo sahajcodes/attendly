@@ -1,11 +1,3 @@
-"""Sends the tests to a SEPARATE test database. Every test file imports this first.
-
-The tests erase every Attendly table in the test database, so it must never be
-your real database. Set a second database (for example a second Supabase
-project) in the environment before running the tests:
-
-    ATTENDLY_TEST_DATABASE_URL=postgresql://...
-"""
 import os
 import sys
 

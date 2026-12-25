@@ -57,10 +57,10 @@ Developed as a collaborative project, Attendly provides dedicated teacher and st
 | Backend | Python, Flask |
 | Frontend | HTML, CSS, JavaScript |
 | Database | PostgreSQL |
-| Database Hosting | Supabase |
+| Database Hosting | Neon |
 | QR Generation | Python qrcode |
 | Database Connectivity | Psycopg 3 |
-| Connection Pooling | psycopg_pool |
+| psycopg_pool |
 | Deployment | Render |
 | Application Server | Gunicorn |
 
